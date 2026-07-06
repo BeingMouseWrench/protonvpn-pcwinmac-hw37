@@ -1,4 +1,4 @@
-# 
+# Ultimate ProtonVPN scripts for Mac OS | Exclusive ProtonVPN scripts for PC Windows. Featuring network protection and wireguard protocol — optimized for maximum performance on every platform.
 
 
 
